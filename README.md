@@ -8,3 +8,4 @@ Repozitorijum sadrži materijale sa časova vježbi iz predmeta Objektno-orijent
   - čas04: Kompozicija objekata.
   - čas05: _Singleton_. Nasleđivanje. Apstraktne klase. Polimorfizam.
   - čas06: Interfejsi.
+  - čas07: Interfejsi - nastavak. Strategija.
