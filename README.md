@@ -10,3 +10,4 @@ Repozitorijum sadrži materijale sa časova vježbi iz predmeta Objektno-orijent
   - čas06: Interfejsi.
   - čas07: Interfejsi - nastavak. _Strategy_ _pattern_.
   - čas08: Nabrojivi tip. _State_ _pattern_.
+  - čas09: Generičke klase, interfejsi i metode.
