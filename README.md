@@ -12,3 +12,4 @@ Repozitorijum sadrži materijale sa časova vježbi iz predmeta Objektno-orijent
   - čas08: Nabrojivi tip. _State_ _pattern_.
   - čas09: Generičke klase, interfejsi i metode.
   - čas10: Generičke kolekcije. Poređenje objekata.
+  - čas11: Datoteke. Izuzeci. Tvrdnje.
